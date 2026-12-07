@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+
+# Virtual environments
+.venv/
+.conda-env/
+venv/
+env/
+
+# Environment / secrets
+.env
+*.env
+
+# Tests / caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Data caches (regenerable from PubChem)
+data/cache/
+data/_pubchem_cache.json
+
+# Logs
+*.log
+!data/compound-db_skipped.log
+
+# Generated verification output (regenerable; the Markdown report is kept)
+results/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
