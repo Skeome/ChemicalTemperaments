@@ -1,6 +1,1 @@
-# Large CSV data files are tracked with git-lfs when available.
-# data/compound-db.csv and data/herb_compound_map.csv are ~7 MB each,
-# under GitHub's 100 MB plain-git limit, so plain git also works.
-# If git-lfs is installed, these lines route CSVs through it.
-*.csv filter=lfs diff=lfs merge=lfs -text
 *.xlsx filter=lfs diff=lfs merge=lfs -text
